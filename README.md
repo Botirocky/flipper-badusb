@@ -1,46 +1,46 @@
 # flipper-badusb
 
-BadUSB-scriptek Flipper Zeróhoz (Momentum firmware), a saját gépem gyorsindítóinak: a Flipper billentyűzetként nyit egy terminált, és beír egy parancsot.
+BadUSB scripts for Flipper Zero (Momentum firmware) that work as quick launchers on my own computer. The Flipper acts as a keyboard, opens a terminal and types a command.
 
-Cél: CachyOS + Hyprland, a kitty terminál `CTRL+ALT+T`-re nyílik, a billentyűzetkiosztás magyar.
+Target: CachyOS + Hyprland, the kitty terminal opens with `CTRL+ALT+T`, and the keyboard layout is Hungarian.
 
-| Script | Mit csinál |
+| Script | What it does |
 |---|---|
-| `terminal.txt` | terminál megnyitása |
-| `halo-szkenneles.txt` | élő eszközök a helyi hálón: `nmap -sn 192.168.1.0/24` |
-| `tplink-szkenneles.txt` | a TP-Link AP portjai és szolgáltatásai: `nmap -sV 192.168.1.191` |
-| `router-ping.txt` | router, TP-Link AP és internet ping |
-| `park-allapot.txt` | a Pi és a nagy gép állapota: `picloud --all` |
-| `rendszer-info.txt` | `fastfetch`, `uptime`, lemezhely |
-| `shade.txt` | a Shade böngésző indítása |
-| `park-top.txt` | park-top műszerfal (Pi + nagy gép) |
-| `halokoveto.txt` | hálózati forgalom-követő |
-| `tailscale.txt` | Tailscale-gépek állapota |
-| `portok.txt` | a laptop nyitott portjai |
-| `wifi.txt` | környező wifik jelerősséggel |
-| `frissites.txt` | rendszerfrissítés (jelszót kér) |
-| `biztonsagi-audit.txt` | Lynis biztonsági audit (jelszót kér) |
-| `docker.txt` | Docker-konténerek |
-| `btop.txt` | erőforrás-figyelő |
-| `zene.txt` | zenelejátszó |
-| `kovacs.txt` | Kovács kódoló agent |
+| `terminal.txt` | opens a terminal |
+| `halo-szkenneles.txt` | live devices on the local network: `nmap -sn 192.168.1.0/24` |
+| `tplink-szkenneles.txt` | ports and services of the TP-Link AP: `nmap -sV 192.168.1.191` |
+| `router-ping.txt` | pings the router, the TP-Link AP and the internet |
+| `park-allapot.txt` | status of the Pi and the big server: `picloud --all` |
+| `rendszer-info.txt` | `fastfetch`, `uptime`, disk space |
+| `shade.txt` | starts the Shade browser |
+| `park-top.txt` | park-top dashboard (Pi + big server) |
+| `halokoveto.txt` | network traffic monitor |
+| `tailscale.txt` | status of Tailscale devices |
+| `portok.txt` | open ports on the laptop |
+| `wifi.txt` | nearby WiFi networks with signal strength |
+| `frissites.txt` | system update (asks for the password) |
+| `biztonsagi-audit.txt` | Lynis security audit (asks for the password) |
+| `docker.txt` | Docker containers |
+| `btop.txt` | resource monitor |
+| `zene.txt` | music player |
+| `kovacs.txt` | Kovács coding agent |
 | `botirocky-ai.txt` | Botirocky AI |
-| `ip.txt` | helyi címek és a kifelé látszó IP (Mullvad-ellenőrzéssel) |
+| `ip.txt` | local addresses and the public IP (with a Mullvad check) |
 
-## Telepítés
+## Install
 
-Flipper USB-n, majd:
+Connect the Flipper over USB, then run:
 
     ./telepit.sh
 
-A scriptek a `/ext/badusb/botirocky/` mappába kerülnek. Firmware-mappa a `storage.py`-hoz: `FW=~/Momentum-Firmware` (alapértelmezett). USB nélkül: másold a `badusb/*.txt` fájlokat az SD-kártyára kézzel.
+The scripts go to `/ext/badusb/botirocky/`. The firmware folder for `storage.py` is `FW=~/Momentum-Firmware` (default). Without USB: copy the `badusb/*.txt` files to the SD card by hand.
 
-## Használat
+## Usage
 
-1. Flipperen: Bad USB → `botirocky` → script
-2. Első alkalommal: Config → Keyboard layout → **hu-HU** (különben a `-`, `/`, `y`/`z` rossz lesz)
-3. Csatlakoztasd a géphez, és indítsd
+1. On the Flipper: Bad USB → `botirocky` → pick a script.
+2. First time only: Config → Keyboard layout → **hu-HU** (otherwise `-`, `/` and `y`/`z` come out wrong).
+3. Plug it into the computer and run it.
 
-Más IP-hez vagy terminálhoz írd át a `.txt` fájlokat: a terminált a `CTRL-ALT t` sor nyitja, a parancs a `STRINGLN` után van.
+For another IP or terminal, edit the `.txt` files: the `CTRL-ALT t` line opens the terminal, and the command comes after `STRINGLN`.
 
-Csak a saját gépeden használd.
+Use it only on your own computer.
