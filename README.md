@@ -13,6 +13,19 @@ Cél: CachyOS + Hyprland, a kitty terminál `CTRL+ALT+T`-re nyílik, a billenty�
 | `park-allapot.txt` | a Pi és a nagy gép állapota: `picloud --all` |
 | `rendszer-info.txt` | `fastfetch`, `uptime`, lemezhely |
 | `shade.txt` | a Shade böngésző indítása |
+| `park-top.txt` | park-top műszerfal (Pi + nagy gép) |
+| `halokoveto.txt` | hálózati forgalom-követő |
+| `tailscale.txt` | Tailscale-gépek állapota |
+| `portok.txt` | a laptop nyitott portjai |
+| `wifi.txt` | környező wifik jelerősséggel |
+| `frissites.txt` | rendszerfrissítés (jelszót kér) |
+| `biztonsagi-audit.txt` | Lynis biztonsági audit (jelszót kér) |
+| `docker.txt` | Docker-konténerek |
+| `btop.txt` | erőforrás-figyelő |
+| `zene.txt` | zenelejátszó |
+| `kovacs.txt` | Kovács kódoló agent |
+| `botirocky-ai.txt` | Botirocky AI |
+| `ip.txt` | helyi címek és a kifelé látszó IP (Mullvad-ellenőrzéssel) |
 
 ## Telepítés
 
